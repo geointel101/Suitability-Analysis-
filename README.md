@@ -154,7 +154,7 @@ The final suitability map has been converted into a **self-contained, animated H
 - Pure CSS colour ramp (no white background issues)
 - Embedded coordinate reference grid values and projection info
 
-> 📁 See [`Cassava_Suitability_Animated.html`](./Cassava_Suitability_Animated.html) — open directly in any browser, no server needed.
+> 📁 See (https://geointel101.github.io/Suitability-Analysis-/Cassava_Suitability_Animated_Kenneth_Sunday_Shaho) — open directly in any browser, no server needed.
 
 ---
 
